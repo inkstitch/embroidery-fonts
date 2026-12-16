@@ -23,14 +23,14 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="16"
-     inkscape:cx="19.65625"
-     inkscape:cy="28.28125"
+     inkscape:cx="28"
+     inkscape:cy="25.125"
      inkscape:window-width="1920"
      inkscape:window-height="1131"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg1064"
+     inkscape:current-layer="g1182"
      showguides="true"
      inkscape:lockguides="true"
      showgrid="false"
@@ -5478,6 +5478,49 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          id="inkstitch_rect5371-2"
          inkscape:connector-curvature="0" />
     </symbol>
+    <symbol
+       id="inkstitch_ignore_layer"
+       transform="scale(0.25, 0.25)"
+       style="opacity:0.7">
+      <title
+         id="title9694">Ignore entire layer when generating stitch plan</title>
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;vector-effect:none;fill:#fafafa;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:1.06501234;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.19503705, 3.19503705;stroke-dashoffset:0;stroke-opacity:1"
+         d="M 9.2465269,-4.9265995e-6 C 9.246525,5.1067241 5.1067028,9.2465451 -2.615882e-5,9.2465451 -5.1067554,9.2465451 -9.2465782,5.1067241 -9.2465801,-4.9265995e-6 -9.24658,-2.4523429 -8.2723922,-4.8042399 -6.538327,-6.5383059 c 1.7340653,-1.734065 4.0859624,-2.708252 6.53830084118,-2.708252 5.10673015882,0 9.24655285882,4.139823 9.24655305882,9.2465529734005 0,0 0,0 0,0"
+         id="inkstitch_path25368-7" />
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         style="color:#000000;fill:#d5d5d5;fill-opacity:1;fill-rule:evenodd;stroke:#5a5a5a;stroke-width:0.63330007;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-opacity:1"
+         d="M 4,4.452769 1.46667,1.286102 H -5.5 l 2.53333,3.166667 z"
+         id="use5800" />
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         style="color:#000000;opacity:0.5;fill:#d5d5d5;fill-opacity:1;fill-rule:evenodd;stroke:#858585;stroke-width:0.63339424;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-opacity:1"
+         d="M 4,2.552769 1.46667,-0.613898 H -5.5 l 2.53333,3.166667 z"
+         id="use5864" />
+      <g
+         id="g5771">
+        <path
+           sodipodi:nodetypes="ccccccccc"
+           inkscape:connector-curvature="0"
+           style="fill:#aa0000;fill-rule:evenodd;stroke:#aa0000;stroke-width:1px"
+           d="m -1.0666699,-5.0472339 h 4.4333333 l 0.6333333,0.6333333 V 0.01943274 L 3.3666634,0.65276607 H -1.0666699 L -1.7000032,0.01943274 V -4.4139006 Z"
+           id="path8011" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path8023"
+           d="m -0.43333658,-3.8755672 c 0,0 3.16666668,3.16666661 3.16666668,3.16666661"
+           style="fill:none;stroke:#ffffff;stroke-width:1.70000005" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path8025"
+           d="m 2.7333301,-3.8755672 c 0,0 -3.16666668,3.16666661 -3.16666668,3.16666661"
+           style="fill:none;stroke:#ffffff;stroke-width:1.79999995;stroke-linejoin:round" />
+      </g>
+    </symbol>
   </defs>
   <g
      inkscape:label="Diacritics"
@@ -5707,10 +5750,42 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          d="M 8.94699,13.2193 H 16.0119 22.3272 M 8.98908,16.9659 H 16.0526 22.4197 M 16,12.125 16.0625,17.875"
          style="fill:none;stroke:#000000;stroke-width:1"
-         inkstitch:satin_column="True"
-         inkstitch:pull_compensation_mm="0.2"
          inkscape:label="Satin 0"
-         id="path247" />
+         id="path247"
+         inkstitch:satin_column="True"
+         inkstitch:satin_method="satin_column"
+         inkstitch:short_stitch_inset="30"
+         inkstitch:short_stitch_distance_mm="0.1"
+         inkstitch:zigzag_spacing_mm="0.2"
+         inkstitch:pull_compensation_percent="0"
+         inkstitch:pull_compensation_mm="0.2"
+         inkstitch:push_compensation_mm="0"
+         inkstitch:reverse_rails="none"
+         inkstitch:swap_satin_rails="False"
+         inkstitch:running_stitch_length_mm="1.5"
+         inkstitch:running_stitch_tolerance_mm="0.1"
+         inkstitch:running_stitch_position="50"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="False"
+         inkstitch:random_width_increase_percent="0"
+         inkstitch:random_width_decrease_percent="0"
+         inkstitch:random_zigzag_spacing_percent="0"
+         inkstitch:split_method="default"
+         inkstitch:max_stitch_length_mm="6"
+         inkstitch:random_split_jitter_percent="0"
+         inkstitch:random_split_phase="False"
+         inkstitch:min_random_split_length_mm=""
+         inkstitch:random_seed=""
+         inkstitch:min_stitch_length_mm=".3"
+         inkstitch:min_jump_stitch_length_mm="3"
+         inkstitch:contour_underlay="True"
+         inkstitch:center_walk_underlay="False"
+         inkstitch:contour_underlay_stitch_length_mm="2"
+         inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+         inkstitch:contour_underlay_inset_mm="0.2"
+         inkstitch:contour_underlay_inset_percent="0"
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -5817,7 +5892,39 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:pull_compensation_mm="0.2"
          inkscape:label="Satin 0"
          id="path240"
-         sodipodi:nodetypes="cccccccc" />
+         sodipodi:nodetypes="cccccccc"
+         inkstitch:satin_method="satin_column"
+         inkstitch:short_stitch_inset="30"
+         inkstitch:short_stitch_distance_mm="0.1"
+         inkstitch:zigzag_spacing_mm="0.2"
+         inkstitch:pull_compensation_percent="0"
+         inkstitch:push_compensation_mm="0"
+         inkstitch:reverse_rails="none"
+         inkstitch:swap_satin_rails="False"
+         inkstitch:running_stitch_length_mm="1.5"
+         inkstitch:running_stitch_tolerance_mm="0.1"
+         inkstitch:running_stitch_position="50"
+         inkstitch:start_at_nearest_point="True"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:random_width_increase_percent="0"
+         inkstitch:random_width_decrease_percent="0"
+         inkstitch:random_zigzag_spacing_percent="0"
+         inkstitch:split_method="default"
+         inkstitch:max_stitch_length_mm="6"
+         inkstitch:random_split_jitter_percent="0"
+         inkstitch:random_split_phase="False"
+         inkstitch:min_random_split_length_mm=""
+         inkstitch:random_seed=""
+         inkstitch:min_stitch_length_mm=".3"
+         inkstitch:min_jump_stitch_length_mm="3"
+         inkstitch:contour_underlay="True"
+         inkstitch:force_lock_stitches="True"
+         inkstitch:center_walk_underlay="False"
+         inkstitch:contour_underlay_stitch_length_mm="2"
+         inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+         inkstitch:contour_underlay_inset_mm="0.2"
+         inkstitch:contour_underlay_inset_percent="0"
+         inkstitch:zigzag_underlay="False" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -6280,7 +6387,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          id="path149"
          sodipodi:nodetypes="ccc" />
       <path
-         d="M 14.8062,18.7626 7.07571,20.3953 M 14.7072,14.0604 7.16828,15.7208"
+         d="M 14.8062,18.7626 7.07571,20.3953 M 14.7072,14.0604 7.16828,15.7208 M 10.4375,14.0625 10.3125,20.8125"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -6357,7 +6464,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:zigzag_underlay="False" />
       <path
-         d="M 7.47461,51.85 H 13.2661 20.8231 26.9375 M 7.65208,47.5465 H 13.3558 14.784 19.8469 20.8648 26.9375 M 20.8125,52.9375 20.875,46.5 M 13.25,52.625 13.375,46.625"
+         d="M 7.47461,51.85 H 13.2661 20.8231 26.9375 M 7.65208,47.5465 H 13.3558 14.784 19.8469 20.8648 26.9375 M 20.8125,52.9375 20.875,46.5 M 13.25,52.625 13.375,46.625 M 24.375,46.4375 V 52.750001 M 9.4375001,46.6875 V 52.812501"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -6807,7 +6914,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 9.1250001,48.875 C 9.1250001,48.875 7.7500001,45.5625 7.5000001,44.375 7.2500001,43.1875 7.5625001,36.25 7.5625001,36.25"
          id="path166" />
       <path
-         d="M 5.71286,35.9316 C 7.4120195,33.415626 8.5374226,30.373802 11.024812,28.495401 14.195921,26.301243 18.516303,26.501131 21.914912,28.0496 25.424879,29.670361 27.321544,33.466496 27.674817,37.173642 28.135927,41.52427 27.577698,46.526162 24.250594,49.706208 21.089415,52.623306 16.354882,53.05884 12.318523,52.135987 8.2191757,51.159019 5.5156467,47.328248 4.5732178,43.406951 3.2191361,38.435633 3.1925508,33.190164 3.7031279,28.092685 4.2169268,23.962539 5.3983788,19.66308 8.5214029,16.715851 12.676765,12.758645 19.167601,12.682427 24.2772,14.5901 M 9.14509,37.4158 C 9.504879,34.482466 11.457774,31.426054 14.597871,31.017051 17.297123,30.448999 20.522735,31.477608 21.704669,34.132882 22.963687,36.800202 22.97983,39.905816 22.529622,42.769004 22.168621,45.11425 20.776339,47.468179 18.408862,48.215588 15.476327,49.177122 11.742104,48.243144 10.262643,45.354161 8.5612155,42.524253 9.1897431,39.12424 8.751597,36.008963 8.6000189,33.515265 8.1231417,31.013734 8.2867117,28.517066 8.6922553,25.038378 9.7665637,21.190285 12.828429,19.131125 16.216693,16.985698 20.798073,17.427318 24.2548,19.1761 M 11.2812,13.625 C 12.2604,15.729167 13.2396,17.833333 14.2188,19.9375 M 2.5,29.875 C 4.5833333,29.791667 6.6666667,29.708333 8.75,29.625 M 2.75,40 C 5.2708333,39.583333 7.7916667,39.166667 10.3125,38.75 M 15.75,47.0625 C 15.75,49.270833 15.75,51.479167 15.75,53.6875 M 21.5625,39.3125 C 23.916667,39.1875 26.270833,39.0625 28.625,38.9375 M 16.4375,32.25 C 16.354167,29.9375 16.270833,27.625 16.1875,25.3125 M 8.1875,30.5 C 9.3541667,31.5625 10.520833,32.625 11.6875,33.6875"
+         d="M 5.71286,35.9316 C 7.4120195,33.415626 8.5374226,30.373802 11.024812,28.495401 14.195921,26.301243 18.516303,26.501131 21.914912,28.0496 25.424879,29.670361 27.321544,33.466496 27.674817,37.173642 28.135927,41.52427 27.577698,46.526162 24.250594,49.706208 21.089415,52.623306 16.354882,53.05884 12.318523,52.135987 8.2191757,51.159019 5.5156467,47.328248 4.5732178,43.406951 3.2191361,38.435633 3.1925508,33.190164 3.7031279,28.092685 4.2169268,23.962539 5.3983788,19.66308 8.5214029,16.715851 12.676765,12.758645 19.167601,12.682427 24.2772,14.5901 M 9.14509,37.4158 C 9.504879,34.482466 11.457774,31.426054 14.597871,31.017051 17.297123,30.448999 20.522735,31.477608 21.704669,34.132882 22.963687,36.800202 22.97983,39.905816 22.529622,42.769004 22.168621,45.11425 20.776339,47.468179 18.408862,48.215588 15.476327,49.177122 11.742104,48.243144 10.262643,45.354161 8.5612155,42.524253 9.1897431,39.12424 8.751597,36.008963 8.6000189,33.515265 8.1231417,31.013734 8.2867117,28.517066 8.6922553,25.038378 9.7665637,21.190285 12.828429,19.131125 16.216693,16.985698 20.798073,17.427318 24.2548,19.1761 M 11.2812,13.625 14.2188,19.9375 M 2.5,29.875 8.75,29.625 M 2.75,40 10.3125,38.75 M 15.75,47.0625 V 53.6875 M 21.5625,39.3125 28.625,38.9375 M 16.4375,32.25 16.1875,25.3125"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -6844,7 +6951,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True" />
+         inkstitch:force_lock_stitches="True"
+         sodipodi:nodetypes="cccccccccccccccccccccccccccccccc" />
       <g
          id="command_group20284"
          inkscape:label="Ink/Stitch Command: Ending position"
@@ -7735,7 +7843,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
        style="display:none"
        id="g2098">
       <path
-         d="M 6.5360055,21.570783 C 6.5086491,19.200368 7.4102927,16.823782 9.0657486,15.11747 10.734407,13.342866 13.161541,12.340448 15.592308,12.371196 17.310077,12.367656 19.05176,12.793987 20.487436,13.759765 21.743131,14.584459 22.820582,15.685813 23.551496,17.003226 24.887608,19.243883 25.060471,22.071052 24.244914,24.523703 23.537841,26.669609 21.944386,28.479584 19.933719,29.510936 16.897928,31.068115 12.996166,30.91698 10.196011,28.931855 7.9755526,27.368811 6.6105437,24.710829 6.5444046,22.00517 6.5387497,21.860449 6.5360053,21.715614 6.5360055,21.570783 Z M 11.247959,19.374396 C 11.935476,17.822726 13.529467,16.745123 15.219198,16.649726 16.98162,16.492807 18.793693,17.397048 19.711652,18.912206 20.784621,20.606192 20.641482,22.979361 19.338662,24.510423 17.896774,26.267955 15.177389,26.741618 13.200082,25.644945 11.708949,24.849263 10.741916,23.186966 10.784181,21.49729 10.782315,20.766857 10.941798,20.037535 11.247959,19.374396 Z M 15.1875,11.5 15.3125,17.875 M 19,21 26.0625,21.0625 M 15.125,25.0625 15.1875,31.875"
+         d="M 8.2528635,27.009469 C 7.2004519,25.564423 6.5881621,23.795231 6.5444046,22.00517 6.5387497,21.860449 6.5360053,21.715614 6.5360055,21.570783 6.5086491,19.200368 7.4102927,16.823782 9.0657486,15.11747 10.734407,13.342866 13.161541,12.340448 15.592308,12.371196 17.310077,12.367656 19.05176,12.793987 20.487436,13.759765 21.743131,14.584459 22.820582,15.685813 23.551496,17.003226 24.887608,19.243883 25.060471,22.071052 24.244914,24.523703 23.537841,26.669609 21.944386,28.479584 19.933719,29.510936 16.897928,31.068115 12.996166,30.91698 10.196011,28.931855 9.4446052,28.402919 8.7911616,27.748596 8.2528635,27.009469 M 11.604002,24.201884 C 11.063242,23.412496 10.760117,22.459331 10.784181,21.49729 10.782315,20.766857 10.941798,20.037535 11.247959,19.374396 11.935476,17.822726 13.529467,16.745123 15.219198,16.649726 16.98162,16.492807 18.793693,17.397048 19.711652,18.912206 20.784621,20.606192 20.641482,22.979361 19.338662,24.510423 17.896774,26.267955 15.177389,26.741618 13.200082,25.644945 12.557947,25.302296 12.013004,24.798935 11.604002,24.201884 M 15.1875,11.5 15.3125,17.875 M 19,21 26.0625,21.0625 M 15.125,25.0625 15.1875,31.875"
          id="path2098"
          style="fill:none;stroke:#000000"
          inkstitch:satin_column="True"
@@ -7771,7 +7879,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:zigzag_underlay="False"
-         sodipodi:nodetypes="ccccccscccccccccccccccc"
+         sodipodi:nodetypes="ccccccccscccccccccccccccc"
          inkstitch:force_lock_stitches="True" />
     </g>
     <g
@@ -10078,8 +10186,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True"
-         sodipodi:insensitive="true" />
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -11918,96 +12025,6 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
        style="display:none"
        id="g1402">
       <g
-         inkscape:label=" ?"
-         style="display:inline"
-         id="g1385-1-1"
-         transform="translate(7.6250001,-0.125)">
-        <path
-           d="M 8.17686,16.244017 C 10.985792,13.64854 14.459629,12.467574 17.71412,13.571324 19.616488,14.196698 21.411836,16.019288 22.172152,18.764174 23.052677,21.750918 22.87501,25.475895 21.475202,28.054414 20.132343,30.750384 19.085158,31.307453 17.690097,33.93108 17.141407,35.049102 16.833352,37.768152 16.896062,39.128825 L 16.89608,41.776301 M 8.6143615,21.859189 C 10.683504,19.709865 11.991844,18.351832 14.58771,18.667081 16.106777,18.797013 17.364823,20.512696 17.724933,21.993754 18.16674,23.810814 17.076221,25.947992 16.179612,27.386722 14.719119,30.012651 13.422639,30.822569 12.307678,33.862691 11.959612,36.245886 12.066584,38.105498 11.990314,41.838801 M 15.552485,19.842865 21.389095,14.600347 M 15.623887,24.192222 23.6875,26.355816 M 11.308976,34.934204 18.586054,35.582039"
-           id="path1385-1-1-1"
-           style="fill:none;stroke:#000000;stroke-width:0.999999"
-           inkstitch:satin_column="True"
-           inkstitch:satin_method="satin_column"
-           inkstitch:short_stitch_inset="30"
-           inkstitch:short_stitch_distance_mm="0.1"
-           inkstitch:zigzag_spacing_mm="0.2"
-           inkstitch:pull_compensation_percent="0"
-           inkstitch:pull_compensation_mm="0.2"
-           inkstitch:push_compensation_mm="0"
-           inkstitch:reverse_rails="none"
-           inkstitch:swap_satin_rails="False"
-           inkstitch:running_stitch_length_mm="1.5"
-           inkstitch:running_stitch_tolerance_mm="0.1"
-           inkstitch:running_stitch_position="50"
-           inkstitch:start_at_nearest_point="True"
-           inkstitch:end_at_nearest_point="True"
-           inkstitch:random_width_increase_percent="0"
-           inkstitch:random_width_decrease_percent="0"
-           inkstitch:random_zigzag_spacing_percent="0"
-           inkstitch:split_method="default"
-           inkstitch:max_stitch_length_mm="6"
-           inkstitch:random_split_jitter_percent="0"
-           inkstitch:random_split_phase="False"
-           inkstitch:min_random_split_length_mm=""
-           inkstitch:random_seed=""
-           inkstitch:min_stitch_length_mm=".3"
-           inkstitch:min_jump_stitch_length_mm="3"
-           inkstitch:contour_underlay="True"
-           inkstitch:contour_underlay_stitch_length_mm="2"
-           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-           inkstitch:contour_underlay_inset_mm="0.2"
-           inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:center_walk_underlay="False"
-           inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True"
-           sodipodi:nodetypes="cccccccccaccccccccc" />
-        <path
-           style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-           d="M 14.8125,48.9375 14.875,45"
-           id="path2-1-1"
-           inkstitch:satin_column="False"
-           inkstitch:min_jump_stitch_length_mm="3" />
-        <path
-           d="M 10.85458,49.003285 C 10.85458,47.756822 11.245136,46.743034 12.026247,45.961923 12.807359,45.180811 13.762977,44.790255 14.8931,44.790255 16.023223,44.790255 16.978841,45.180811 17.759953,45.961923 18.541064,46.743034 18.93162,47.756822 18.93162,49.003285 M 10.85458,49.003285 C 10.85458,50.249748 11.245136,51.263535 12.026247,52.044647 12.807359,52.825758 13.762977,53.216314 14.8931,53.216314 16.023223,53.216314 16.978841,52.825758 17.759953,52.044647 18.541064,51.263535 18.93162,50.249748 18.93162,49.003285 M 14.936823,43.643463 V 54.106538"
-           id="path1384-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1"
-           sodipodi:nodetypes="csssccsssccc"
-           style="fill:none;stroke:#000000;stroke-width:1"
-           inkstitch:satin_column="True"
-           inkstitch:satin_method="satin_column"
-           inkstitch:short_stitch_inset="30"
-           inkstitch:short_stitch_distance_mm="0.1"
-           inkstitch:zigzag_spacing_mm="0.2"
-           inkstitch:pull_compensation_percent="0"
-           inkstitch:pull_compensation_mm="0.2"
-           inkstitch:push_compensation_mm="0"
-           inkstitch:reverse_rails="none"
-           inkstitch:swap_satin_rails="False"
-           inkstitch:running_stitch_length_mm="1.5"
-           inkstitch:running_stitch_tolerance_mm="0.1"
-           inkstitch:running_stitch_position="50"
-           inkstitch:start_at_nearest_point="True"
-           inkstitch:end_at_nearest_point="True"
-           inkstitch:random_width_increase_percent="0"
-           inkstitch:random_width_decrease_percent="0"
-           inkstitch:random_zigzag_spacing_percent="0"
-           inkstitch:split_method="default"
-           inkstitch:max_stitch_length_mm="6"
-           inkstitch:random_split_jitter_percent="0"
-           inkstitch:random_split_phase="False"
-           inkstitch:min_random_split_length_mm=""
-           inkstitch:random_seed=""
-           inkstitch:min_stitch_length_mm=".3"
-           inkstitch:min_jump_stitch_length_mm="3"
-           inkstitch:contour_underlay="True"
-           inkstitch:center_walk_underlay="False"
-           inkstitch:contour_underlay_stitch_length_mm="2"
-           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-           inkstitch:contour_underlay_inset_mm="0.2"
-           inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True" />
-      </g>
-      <g
          inkscape:label=" !"
          style="display:inline"
          id="g1380-1-1-1-1"
@@ -12063,6 +12080,96 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            id="path1384-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1"
            sodipodi:nodetypes="csssccsssccc"
            style="fill:none;stroke:#000000"
+           inkstitch:satin_column="True"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:pull_compensation_mm="0.2"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:start_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="True"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
+      </g>
+      <g
+         inkscape:label=" ?"
+         style="display:inline"
+         id="g1385-1-1"
+         transform="translate(7.6250001,-0.125)">
+        <path
+           d="M 8.17686,16.244017 C 10.985792,13.64854 14.459629,12.467574 17.71412,13.571324 19.616488,14.196698 21.411836,16.019288 22.172152,18.764174 23.052677,21.750918 22.87501,25.475895 21.475202,28.054414 20.132343,30.750384 19.085158,31.307453 17.690097,33.93108 17.141407,35.049102 16.833352,37.768152 16.896062,39.128825 L 16.89608,41.776301 M 8.6143615,21.859189 C 10.683504,19.709865 11.991844,18.351832 14.58771,18.667081 16.106777,18.797013 17.364823,20.512696 17.724933,21.993754 18.16674,23.810814 17.076221,25.947992 16.179612,27.386722 14.719119,30.012651 13.422639,30.822569 12.307678,33.862691 11.959612,36.245886 12.066584,38.105498 11.990314,41.838801 M 15.552485,19.842865 21.389095,14.600347 M 15.623887,24.192222 23.6875,26.355816 M 11.308976,34.934204 18.586054,35.582039"
+           id="path1385-1-1-1"
+           style="fill:none;stroke:#000000;stroke-width:0.999999"
+           inkstitch:satin_column="True"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:pull_compensation_mm="0.2"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:start_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="True"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True"
+           sodipodi:nodetypes="cccccccccaccccccccc" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
+           d="M 14.8125,48.9375 14.875,45"
+           id="path2-1-1"
+           inkstitch:satin_column="False"
+           inkstitch:min_jump_stitch_length_mm="3" />
+        <path
+           d="M 10.85458,49.003285 C 10.85458,47.756822 11.245136,46.743034 12.026247,45.961923 12.807359,45.180811 13.762977,44.790255 14.8931,44.790255 16.023223,44.790255 16.978841,45.180811 17.759953,45.961923 18.541064,46.743034 18.93162,47.756822 18.93162,49.003285 M 10.85458,49.003285 C 10.85458,50.249748 11.245136,51.263535 12.026247,52.044647 12.807359,52.825758 13.762977,53.216314 14.8931,53.216314 16.023223,53.216314 16.978841,52.825758 17.759953,52.044647 18.541064,51.263535 18.93162,50.249748 18.93162,49.003285 M 14.936823,43.643463 V 54.106538"
+           id="path1384-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1"
+           sodipodi:nodetypes="csssccsssccc"
+           style="fill:none;stroke:#000000;stroke-width:1"
            inkstitch:satin_column="True"
            inkstitch:satin_method="satin_column"
            inkstitch:short_stitch_inset="30"
@@ -14696,8 +14803,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True" />
+         inkstitch:zigzag_underlay="False" />
       <path
          id="path170"
          style="fill:none;stroke:#000000"
@@ -14735,7 +14841,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -16784,174 +16891,50 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          style="display:inline"
          id="g162-1-1-1-1-1"
          transform="translate(-1.625,0.37499999)">
-        <g
-           inkscape:label=" Ą"
-           style="display:inline"
-           id="g1075-1-1-1-1-1-1">
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
-             d="M 2.2767134,48.907178 8.432272,39.968969"
-             id="path241-1-1-1-1-1" />
-          <path
-             d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 1"
-             id="path242-1-1-1-1-1"
-             sodipodi:nodetypes="cccccccccccc"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path243-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 1.11474,51.2682 3.23122,44.3538 7.45115,30.5674 12.312519,14.685488 M 15.4311,20.4904 8.5166234,20.448242 M 6.23988,30.6091 13.576,30.3562 M 2.36104,44.3538 H 8.85389 M 6.38902,51.2682 8.30872,44.3538 12.2932,30.4004 15.5161,18.8401 16.433147,14.660755"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path244-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 18.906906,14.705171 23.6718,30.2719 27.7533,43.6061 30.0968,51.2624 M 17.7078,30.2719 H 24.8752 M 21.2493,43.6792 28.754,43.5948 M 15.81051,20.406098 21.839584,20.321775 M 15.204843,14.774226 15.931291,18.85583 18.859,30.2719 22.6709,43.6632 24.7995,51.1908"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:force_lock_stitches="True" />
-          <path
-             style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-             d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
-             id="path246-1-1-1-1-1"
-             sodipodi:nodetypes="cc" />
-          <path
-             d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
-             style="fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path245-1-1-1-1-1"
-             inkstitch:start_at_nearest_point="False"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False" />
-        </g>
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
+           d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
+           id="path246-1-1-1-1-1"
+           sodipodi:nodetypes="cc" />
+        <path
+           d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
+           style="fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path245-1-1-1-1-1"
+           inkstitch:start_at_nearest_point="False"
+           inkstitch:end_at_nearest_point="False"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
       </g>
     </g>
     <g
@@ -19768,182 +19751,56 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
            inkstitch:contour_underlay_inset_mm="0.2"
            inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True" />
+           inkstitch:zigzag_underlay="False" />
       </g>
       <g
          inkscape:label=" ̨"
          style="display:inline"
          id="g162-1-1-1-1-1-1-1"
          transform="translate(-4.875,1)">
-        <g
-           inkscape:label=" Ą"
-           style="display:inline"
-           id="g1075-1-1-1-1-1-1-1-1">
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
-             d="M 2.2767134,48.907178 8.432272,39.968969"
-             id="path241-1-1-1-1-1-1-1" />
-          <path
-             d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 1"
-             id="path242-1-1-1-1-1-1-1"
-             sodipodi:nodetypes="cccccccccccc"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path243-1-1-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 1.11474,51.2682 3.23122,44.3538 7.45115,30.5674 12.312519,14.685488 M 15.4311,20.4904 8.5166234,20.448242 M 6.23988,30.6091 13.576,30.3562 M 2.36104,44.3538 H 8.85389 M 6.38902,51.2682 8.30872,44.3538 12.2932,30.4004 15.5161,18.8401 16.433147,14.660755"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path244-1-1-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 18.906906,14.705171 23.6718,30.2719 27.7533,43.6061 30.0968,51.2624 M 17.7078,30.2719 H 24.8752 M 21.2493,43.6792 28.754,43.5948 M 15.81051,20.406098 21.839584,20.321775 M 15.204843,14.774226 15.931291,18.85583 18.859,30.2719 22.6709,43.6632 24.7995,51.1908"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:force_lock_stitches="True" />
-          <path
-             style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-             d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
-             id="path246-1-1-1-1-1-1-1"
-             sodipodi:nodetypes="cc" />
-          <path
-             d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
-             style="fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path245-1-1-1-1-1-1-1"
-             inkstitch:start_at_nearest_point="False"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False" />
-        </g>
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
+           d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
+           id="path246-1-1-1-1-1-1-1"
+           sodipodi:nodetypes="cc" />
+        <path
+           d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
+           style="fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path245-1-1-1-1-1-1-1"
+           inkstitch:start_at_nearest_point="False"
+           inkstitch:end_at_nearest_point="False"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False" />
       </g>
     </g>
     <g
@@ -22081,8 +21938,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True" />
+         inkstitch:zigzag_underlay="False" />
       <path
          id="path170-1"
          style="fill:none;stroke:#000000"
@@ -22120,7 +21976,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -22214,8 +22071,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True" />
+         inkstitch:zigzag_underlay="False" />
       <path
          id="path170-1-1"
          style="fill:none;stroke:#000000"
@@ -22253,7 +22109,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -22271,16 +22128,16 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
         <path
            d="M 9.6988,65.8849 13.8227,56.902 M 5.4931999,65.9837 7.1851999,56.3558 M 4.875,61.312501 13.0625,61.500001"
            style="fill:none;stroke:#000000;stroke-width:1"
-           inkstitch:satin_column="True"
-           inkstitch:pull_compensation_mm="0.2"
            inkscape:label="Satin 0"
            id="path235-1-1-1-1-1-1-1-1-1-1-1-1-1"
            sodipodi:nodetypes="cccc"
+           inkstitch:satin_column="True"
            inkstitch:satin_method="satin_column"
            inkstitch:short_stitch_inset="30"
            inkstitch:short_stitch_distance_mm="0.1"
            inkstitch:zigzag_spacing_mm="0.2"
            inkstitch:pull_compensation_percent="0"
+           inkstitch:pull_compensation_mm="0.2"
            inkstitch:push_compensation_mm="0"
            inkstitch:reverse_rails="none"
            inkstitch:swap_satin_rails="False"
@@ -22288,7 +22145,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:running_stitch_tolerance_mm="0.1"
            inkstitch:running_stitch_position="50"
            inkstitch:start_at_nearest_point="True"
-           inkstitch:end_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="False"
            inkstitch:random_width_increase_percent="0"
            inkstitch:random_width_decrease_percent="0"
            inkstitch:random_zigzag_spacing_percent="0"
@@ -22306,7 +22163,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
            inkstitch:contour_underlay_inset_mm="0.2"
            inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False" />
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
       </g>
       <g
          inkscape:label=" r"
@@ -22354,8 +22212,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
            inkstitch:contour_underlay_inset_mm="0.2"
            inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True" />
+           inkstitch:zigzag_underlay="False" />
         <path
            id="path170-1-1-1"
            style="fill:none;stroke:#000000"
@@ -22393,7 +22250,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
            inkstitch:contour_underlay_inset_mm="0.2"
            inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False" />
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
       </g>
     </g>
     <g
@@ -23069,8 +22927,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
-         inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True" />
+         inkstitch:zigzag_underlay="False" />
       <path
          style="fill:none;stroke:#000000;stroke-linejoin:bevel;paint-order:fill markers stroke"
          d="M 19.3125,51.375 C 13.967828,48.30027 13.039086,45.718526 13.625,39.9375 13.656511,39.626593 13.4375,32.6875 13.4375,32 13.4375,31.3125 12.8125,19.5 12.875,19.25 12.9375,19 12.75,16.1875 12.75,16.1875"
@@ -24291,182 +24148,57 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
            inkstitch:contour_underlay_inset_mm="0.2"
            inkstitch:contour_underlay_inset_percent="0"
-           inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True" />
+           inkstitch:zigzag_underlay="False" />
       </g>
       <g
          inkscape:label=" ̨"
          style="display:inline"
          id="g162-1-1-1-1-1-1-1-1"
          transform="translate(-2.75,0.0625)">
-        <g
-           inkscape:label=" Ą"
-           style="display:inline"
-           id="g1075-1-1-1-1-1-1-1-1-1">
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
-             d="M 2.2767134,48.907178 8.432272,39.968969"
-             id="path241-1-1-1-1-1-1-1-1" />
-          <path
-             d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 1"
-             id="path242-1-1-1-1-1-1-1-1"
-             sodipodi:nodetypes="cccccccccccc"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path243-1-1-1-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 1.11474,51.2682 3.23122,44.3538 7.45115,30.5674 12.312519,14.685488 M 15.4311,20.4904 8.5166234,20.448242 M 6.23988,30.6091 13.576,30.3562 M 2.36104,44.3538 H 8.85389 M 6.38902,51.2682 8.30872,44.3538 12.2932,30.4004 15.5161,18.8401 16.433147,14.660755"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path244-1-1-1-1-1-1-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 18.906906,14.705171 23.6718,30.2719 27.7533,43.6061 30.0968,51.2624 M 17.7078,30.2719 H 24.8752 M 21.2493,43.6792 28.754,43.5948 M 15.81051,20.406098 21.839584,20.321775 M 15.204843,14.774226 15.931291,18.85583 18.859,30.2719 22.6709,43.6632 24.7995,51.1908"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:force_lock_stitches="True" />
-          <path
-             style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-             d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
-             id="path246-1-1-1-1-1-1-1-1"
-             sodipodi:nodetypes="cc" />
-          <path
-             d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
-             style="fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path245-1-1-1-1-1-1-1-1"
-             inkstitch:start_at_nearest_point="False"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False" />
-        </g>
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
+           d="M 26.625,51.156251 C 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
+           id="path246-1-1-1-1-1-1-1-1"
+           sodipodi:nodetypes="cc" />
+        <path
+           d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
+           style="fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path245-1-1-1-1-1-1-1-1"
+           inkstitch:start_at_nearest_point="False"
+           inkstitch:end_at_nearest_point="False"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
       </g>
     </g>
     <g
@@ -28078,7 +27810,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -28236,7 +27969,6 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
          inkstitch:zigzag_underlay="False"
-         inkstitch:force_lock_stitches="True"
          inkscape:label="path2268 1" />
       <path
          id="path2266-1"
@@ -29657,7 +29389,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2194"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846"
+         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846 M 1.5,32.4375 8.3750001,32.6875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -29695,7 +29427,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2195"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916"
+         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916 M 9.1875001,36.75 H 14.875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -29733,7 +29465,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2196"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218"
+         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218 M 16.375,36.6875 21.8125,36.75"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -29771,7 +29503,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2197"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968"
+         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968 M 23.25,29.6875 30.125,29.75"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -29857,7 +29589,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:zigzag_underlay="False" />
       <path
-         d="M 0.970874,51.0349 8.97853,38.3668 17.8096,25.2125 24.0627,14.6722 M 6.40086,51.1556 14.2571,38.3668 22.8175,25.2125 29.5291,14.6722 M 15.1781,38.3668 H 7.92634 M 23.526,25.2125 H 17.1175"
+         d="M 0.970874,51.0349 8.97853,38.3668 17.8096,25.2125 24.0627,14.6722 M 6.40086,51.1556 14.2571,38.3668 22.8175,25.2125 29.5291,14.6722 M 15.1781,38.3668 H 7.92634 M 23.526,25.2125 H 17.1175 M 2,47.75 H 9.7500001 M 21.0625,17.6875 H 29"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:center_walk_underlay="False"
@@ -30195,7 +29927,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 20.625,37 20.875,42.875"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -30321,7 +30053,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path253-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 21,42.75 20.625,36.9375"
          style="display:inline;fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -30486,7 +30218,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 21.125,42.625 20.9375,36.9375"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -30656,7 +30388,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 20.9375,36.9375 21,42.75"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -30866,7 +30598,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 20.625,36.9375 20.8125,42.8125"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -31036,7 +30768,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 20.4375,36.9375 20.75,43"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -31206,7 +30938,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.4017134,49.344678 8.557272,40.406469"
          id="path241-1" />
       <path
-         d="M 23.205036,42.36213 15.5921,42.44 H 10.6635 L 8.1892873,42.362291 M 22.705661,38.345425 15.4972,38.3389 H 10.6453 L 8.6512082,38.345186 M 10.6443,38.1087 10.6653,42.8518 M 15.4928,38.1508 15.5982,42.7043"
+         d="M 23.205036,42.36213 15.5921,42.44 H 10.6635 L 8.1892873,42.362291 M 22.705661,38.345425 15.4972,38.3389 H 10.6453 L 8.6512082,38.345186 M 10.6443,38.1087 10.6653,42.8518 M 15.4928,38.1508 15.5982,42.7043 M 20.375,37.625 20.3125,43.3125"
          style="display:inline;fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -31375,7 +31107,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1-1-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 20.3125,37.1875 20.5,42.8125"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -31545,7 +31277,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1-1-1-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 19.875,36.9375 20.0625,42.9375"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
@@ -31799,7 +31531,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
     <g
        inkscape:groupmode="layer"
        inkscape:label="GlyphLayer-Č"
-       style="display:none"
+       style="display:inline"
        id="g1082">
       <path
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
@@ -31810,70 +31542,45 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkscape:label=" ̌"
          style="display:inline"
          id="g165-1">
-        <g
-           inkscape:label=" Č"
-           style="display:inline"
-           id="g1082-1-1">
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-             d="M 12,48.875 C -1.6614255,29.839443 10.983231,19.323074 11.948191,18.563059 13.601939,17.546455 15.875702,17.708613 17.204409,16.144985 17.632266,15.56805 17.707825,14.827976 18,14.1875"
-             id="path238-1"
-             sodipodi:nodetypes="cccc" />
-          <path
-             d="M 25.2812,5.39221 20.2773,11.7004 H 17.8226 15.4928 L 10.8551,5.85392 M 21.6491,5.423 17.8724,9.47271 17.8534,9.45224 14.4463,5.77669 M 17.875,7.875 17.8125,12.4375"
-             style="display:inline;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path237-1"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False"
-             inkstitch:force_lock_stitches="True" />
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-             d="M 17.875,14.4375 C 19.327252,17.520619 21.660171,17.397595 24.6875,17.625"
-             id="path239-1"
-             sodipodi:nodetypes="cc" />
-          <path
-             d="M 26.0747,21.1077 C 22.247018,18.35273 16.289837,17.59212 12.639969,21.042702 9.165364,24.627772 8.9644342,28.80707 8.8819496,33.507813 8.99648,37.55637 9.3689296,41.996775 11.92896,45.31636 13.723617,47.671285 16.766702,48.657916 19.644586,48.367422 21.952583,48.214553 24.212906,47.39622 26.0838,46.0361 M 26.1163,16.1576 C 20.235115,13.40352 12.267026,14.038897 7.9391304,19.266001 4.0028089,23.966828 3.3770602,29.251811 3.6180334,35.150931 3.9000302,40.719902 5.5815767,46.835008 10.404253,50.166546 14.99357,53.289394 21.231035,53.214608 26.1652,50.9659 M 17.75,47.0625 17.625,54 M 18.5625,19.6875 18.6875,13.5625 M 2.3125,33.0625 H 9.6875"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 1"
-             id="path236-1"
-             sodipodi:nodetypes="ccccccccccccccccc"
-             inkstitch:start_at_nearest_point="False"
-             inkstitch:end_at_nearest_point="False" />
-        </g>
+        <path
+           d="M 25.2812,5.39221 20.2773,11.7004 H 17.8226 15.4928 L 10.8551,5.85392 M 21.6491,5.423 17.8724,9.47271 17.8534,9.45224 14.4463,5.77669 M 17.875,7.875 17.8125,12.4375"
+           style="display:inline;fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path237-1"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:start_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="True"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False"
+           inkstitch:force_lock_stitches="True" />
       </g>
       <path
          d="M 27.19309,20.656473 C 25.958075,19.624474 24.61309,18.837785 23.158137,18.296408 22.430664,18.025718 21.707417,17.822702 20.988397,17.687357 20.269378,17.552013 19.529214,17.484341 18.767904,17.484341 17.126856,17.484341 15.68459,17.805784 14.441107,18.44867 13.197624,19.091556 12.161392,20.055886 11.33241,21.341659 9.67444,23.913204 8.8454549,27.795905 8.8454549,32.989761 8.8454549,38.166688 9.67444,42.040935 11.33241,44.612501 12.99038,47.184066 15.485793,48.469839 18.818648,48.469819 19.579958,48.469819 20.320122,48.402146 21.039142,48.266802 21.758161,48.131458 22.481408,47.928441 23.208881,47.657752 24.613077,47.133292 25.941143,46.346604 27.19308,45.297687 M 27.19306,15.403337 C 26.584009,15.064976 25.915747,14.756221 25.188274,14.477073 24.460801,14.197925 23.792539,13.98222 23.183489,13.829958 22.574438,13.677695 21.893485,13.555039 21.14063,13.46199 20.387775,13.368942 19.605313,13.322417 18.793246,13.322417 16.424714,13.322417 14.293038,13.749599 12.398218,14.603963 10.503399,15.458326 8.8792649,16.756787 7.5258159,18.499344 6.1723668,20.241901 5.1615134,22.331281 4.4932555,24.767482 3.8249976,27.203683 3.490866,29.952867 3.4908607,33.015033 3.4908554,36.077199 3.824987,38.822152 4.4932555,41.249893 5.161524,43.677633 6.1639201,45.754324 7.5004438,47.479967 8.8538888,49.222524 10.48225,50.516755 12.385527,51.362657 14.288804,52.20856 16.424708,52.631512 18.793236,52.631512 L 18.793276,52.631542 C 19.554588,52.631542 20.311671,52.589247 21.064524,52.504657 21.817377,52.420067 22.523705,52.293181 23.183509,52.124 24.536953,51.768718 25.873481,51.244258 27.19309,50.550621 M 12.118203,13.451543 14.373722,19.967487 M 2.2816339,34.127134 9.862684,34.189787 M 19.323333,47.346982 19.135373,53.674966"
@@ -31930,50 +31637,45 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          style="display:inline"
          id="g166-1"
          transform="translate(2.5)">
-        <g
-           inkscape:label=" ¸"
-           style="display:inline"
-           id="g2103-1-1">
-          <path
-             d="M 10.6988,61.3849 C 12.788662,61.835986 15.021539,62.061046 17.118926,61.53413 18.55843,61.242495 19.849388,60.209417 20.2708,58.777077 20.935432,56.540513 19.772986,54.245037 18.3227,52.5895 M 10.7432,58.2337 C 11.887703,58.655909 13.127912,58.793699 14.340466,58.686368 15.44568,58.680902 16.72167,58.08548 16.892774,56.881032 17.144735,55.273584 16.0221,53.951778 15.2477,52.6683 M 16,57.1875 20.5,59.75"
-             style="fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path235-1"
-             sodipodi:nodetypes="cccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False" />
-        </g>
+        <path
+           d="M 10.6988,61.3849 C 12.788662,61.835986 15.021539,62.061046 17.118926,61.53413 18.55843,61.242495 19.849388,60.209417 20.2708,58.777077 20.935432,56.540513 19.772986,54.245037 18.3227,52.5895 M 10.7432,58.2337 C 11.887703,58.655909 13.127912,58.793699 14.340466,58.686368 15.44568,58.680902 16.72167,58.08548 16.892774,56.881032 17.144735,55.273584 16.0221,53.951778 15.2477,52.6683 M 16,57.1875 20.5,59.75"
+           style="fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path235-1"
+           sodipodi:nodetypes="cccccccccc"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:start_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="True"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False" />
       </g>
       <path
          d="M 27.19309,20.656473 C 25.958075,19.624474 24.61309,18.837785 23.158137,18.296408 22.430664,18.025718 21.707417,17.822702 20.988397,17.687357 20.269378,17.552013 19.529214,17.484341 18.767904,17.484341 17.126856,17.484341 15.68459,17.805784 14.441107,18.44867 13.197624,19.091556 12.161392,20.055886 11.33241,21.341659 9.67444,23.913204 8.8454549,27.795905 8.8454549,32.989761 8.8454549,38.166688 9.67444,42.040935 11.33241,44.612501 12.99038,47.184066 15.485793,48.469839 18.818648,48.469819 19.579958,48.469819 20.320122,48.402146 21.039142,48.266802 21.758161,48.131458 22.481408,47.928441 23.208881,47.657752 24.613077,47.133292 25.941143,46.346604 27.19308,45.297687 M 27.19306,15.403337 C 26.584009,15.064976 25.915747,14.756221 25.188274,14.477073 24.460801,14.197925 23.792539,13.98222 23.183489,13.829958 22.574438,13.677695 21.893485,13.555039 21.14063,13.46199 20.387775,13.368942 19.605313,13.322417 18.793246,13.322417 16.424714,13.322417 14.293038,13.749599 12.398218,14.603963 10.503399,15.458326 8.8792649,16.756787 7.5258159,18.499344 6.1723668,20.241901 5.1615134,22.331281 4.4932555,24.767482 3.8249976,27.203683 3.490866,29.952867 3.4908607,33.015033 3.4908554,36.077199 3.824987,38.822152 4.4932555,41.249893 5.161524,43.677633 6.1639201,45.754324 7.5004438,47.479967 8.8538888,49.222524 10.48225,50.516755 12.385527,51.362657 14.288804,52.20856 16.424708,52.631512 18.793236,52.631512 L 18.793276,52.631542 C 19.554588,52.631542 20.311671,52.589247 21.064524,52.504657 21.817377,52.420067 22.523705,52.293181 23.183509,52.124 24.536953,51.768718 25.873481,51.244258 27.19309,50.550621 M 12.118203,13.451543 14.373722,19.967487 M 2.2816339,34.127134 9.862684,34.189787 M 19.323333,47.346982 19.135373,53.674966"
@@ -32186,7 +31888,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:running_stitch_length_mm="1.5"
          inkstitch:running_stitch_tolerance_mm="0.1"
          inkstitch:running_stitch_position="50"
-         inkstitch:start_at_nearest_point="False"
+         inkstitch:start_at_nearest_point="True"
          inkstitch:end_at_nearest_point="False"
          inkstitch:random_width_increase_percent="0"
          inkstitch:random_width_decrease_percent="0"
@@ -34019,170 +33721,45 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkscape:label=" ̆"
          style="display:inline"
          id="g157-1-1">
-        <g
-           inkscape:label=" Ă"
-           style="display:inline"
-           id="g1070-1-1-1">
-          <path
-             style="display:none;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
-             d="M 2.2767134,48.907178 8.432272,39.968969"
-             id="path253-1-1" />
-          <path
-             d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 1"
-             id="path254-1-1"
-             sodipodi:nodetypes="cccccccccccc"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             id="path255-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 1.11474,51.2682 3.23122,44.3538 7.45115,30.5674 12.312519,14.685488 M 15.4311,20.4904 8.5166234,20.448242 M 6.23988,30.6091 13.576,30.3562 M 2.36104,44.3538 H 8.85389 M 6.38902,51.2682 8.30872,44.3538 12.2932,30.4004 15.5161,18.8401 16.433147,14.660755"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0" />
-          <path
-             d="M 7.7779,6.11275 C 7.8684678,6.8411451 8.098696,7.5475877 8.4206673,8.2055903 9.300805,10.041305 11.239514,11.099315 13.187117,11.410059 15.501533,11.760343 17.980782,11.720583 20.145287,10.738797 22.038353,9.8963957 23.266061,7.9564531 23.4688,5.92597 M 10.9427,6.07719 C 11.090939,6.4533315 11.253262,6.8112051 11.606039,7.0392067 12.152894,7.6266277 12.916888,7.8876354 13.67139,8.0854836 15.040422,8.3476786 16.483732,8.3702208 17.835844,8.0075969 18.935068,7.7319584 19.972907,6.9954107 20.343,5.88876 M 15.375,12.6875 15.3125,7.25 M 8.75,10.5625 13,6.625 M 21.75,11.375 17.125,6.875"
-             style="fill:none;stroke:#000000;stroke-width:1"
-             inkstitch:satin_column="True"
-             inkstitch:pull_compensation_mm="0.2"
-             inkscape:label="Satin 0"
-             id="path257-1-1"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="True"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="cccccccccccccccc" />
-          <path
-             id="path256-1-1"
-             style="display:none;fill:none;stroke:#000000;stroke-width:1"
-             d="M 18.906906,14.705171 23.6718,30.2719 27.7533,43.6061 30.0968,51.2624 M 17.7078,30.2719 H 24.8752 M 21.2493,43.6792 28.754,43.5948 M 15.81051,20.406098 21.839584,20.321775 M 15.204843,14.774226 15.931291,18.85583 18.859,30.2719 22.6709,43.6632 24.7995,51.1908"
-             inkstitch:satin_column="True"
-             inkstitch:center_walk_underlay="False"
-             inkstitch:contour_underlay="True"
-             inkstitch:zigzag_underlay="False"
-             sodipodi:nodetypes="ccccccccccccccc"
-             inkstitch:satin_method="satin_column"
-             inkstitch:short_stitch_inset="30"
-             inkstitch:short_stitch_distance_mm="0.1"
-             inkstitch:zigzag_spacing_mm="0.2"
-             inkstitch:pull_compensation_percent="0"
-             inkstitch:pull_compensation_mm="0.2"
-             inkstitch:push_compensation_mm="0"
-             inkstitch:reverse_rails="none"
-             inkstitch:swap_satin_rails="False"
-             inkstitch:running_stitch_length_mm="1.5"
-             inkstitch:running_stitch_tolerance_mm="0.1"
-             inkstitch:running_stitch_position="50"
-             inkstitch:start_at_nearest_point="True"
-             inkstitch:end_at_nearest_point="False"
-             inkstitch:random_width_increase_percent="0"
-             inkstitch:random_width_decrease_percent="0"
-             inkstitch:random_zigzag_spacing_percent="0"
-             inkstitch:split_method="default"
-             inkstitch:max_stitch_length_mm="6"
-             inkstitch:random_split_jitter_percent="0"
-             inkstitch:random_split_phase="False"
-             inkstitch:min_random_split_length_mm=""
-             inkstitch:random_seed=""
-             inkstitch:min_stitch_length_mm=".3"
-             inkstitch:min_jump_stitch_length_mm="3"
-             inkstitch:contour_underlay_stitch_length_mm="2"
-             inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
-             inkstitch:contour_underlay_inset_mm="0.2"
-             inkstitch:contour_underlay_inset_percent="0"
-             inkstitch:force_lock_stitches="True" />
-        </g>
+        <path
+           d="M 7.7779,6.11275 C 7.8684678,6.8411451 8.098696,7.5475877 8.4206673,8.2055903 9.300805,10.041305 11.239514,11.099315 13.187117,11.410059 15.501533,11.760343 17.980782,11.720583 20.145287,10.738797 22.038353,9.8963957 23.266061,7.9564531 23.4688,5.92597 M 10.9427,6.07719 C 11.090939,6.4533315 11.253262,6.8112051 11.606039,7.0392067 12.152894,7.6266277 12.916888,7.8876354 13.67139,8.0854836 15.040422,8.3476786 16.483732,8.3702208 17.835844,8.0075969 18.935068,7.7319584 19.972907,6.9954107 20.343,5.88876 M 15.375,12.6875 15.3125,7.25 M 8.75,10.5625 13,6.625 M 21.75,11.375 17.125,6.875"
+           style="fill:none;stroke:#000000;stroke-width:1"
+           inkstitch:satin_column="True"
+           inkstitch:pull_compensation_mm="0.2"
+           inkscape:label="Satin 0"
+           id="path257-1-1"
+           inkstitch:satin_method="satin_column"
+           inkstitch:short_stitch_inset="30"
+           inkstitch:short_stitch_distance_mm="0.1"
+           inkstitch:zigzag_spacing_mm="0.2"
+           inkstitch:pull_compensation_percent="0"
+           inkstitch:push_compensation_mm="0"
+           inkstitch:reverse_rails="none"
+           inkstitch:swap_satin_rails="False"
+           inkstitch:running_stitch_length_mm="1.5"
+           inkstitch:running_stitch_tolerance_mm="0.1"
+           inkstitch:running_stitch_position="50"
+           inkstitch:start_at_nearest_point="True"
+           inkstitch:end_at_nearest_point="True"
+           inkstitch:random_width_increase_percent="0"
+           inkstitch:random_width_decrease_percent="0"
+           inkstitch:random_zigzag_spacing_percent="0"
+           inkstitch:split_method="default"
+           inkstitch:max_stitch_length_mm="6"
+           inkstitch:random_split_jitter_percent="0"
+           inkstitch:random_split_phase="False"
+           inkstitch:min_random_split_length_mm=""
+           inkstitch:random_seed=""
+           inkstitch:min_stitch_length_mm=".3"
+           inkstitch:min_jump_stitch_length_mm="3"
+           inkstitch:contour_underlay="True"
+           inkstitch:center_walk_underlay="False"
+           inkstitch:contour_underlay_stitch_length_mm="2"
+           inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+           inkstitch:contour_underlay_inset_mm="0.2"
+           inkstitch:contour_underlay_inset_percent="0"
+           inkstitch:zigzag_underlay="False"
+           sodipodi:nodetypes="cccccccccccccccc" />
       </g>
       <path
          style="fill:none;stroke:#000000;stroke-linejoin:bevel;paint-order:fill markers stroke"
@@ -34932,7 +34509,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35102,7 +34680,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35316,7 +34895,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35487,7 +35067,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35657,7 +35238,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35827,7 +35409,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -35998,7 +35581,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -36164,7 +35748,8 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          inkstitch:contour_underlay_inset_mm="0.2"
          inkstitch:contour_underlay_inset_percent="0"
          inkstitch:center_walk_underlay="False"
-         inkstitch:zigzag_underlay="False" />
+         inkstitch:zigzag_underlay="False"
+         inkstitch:force_lock_stitches="True" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -36262,7 +35847,6 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_inset_percent="0"
            inkstitch:center_walk_underlay="False"
            inkstitch:zigzag_underlay="False"
-           inkstitch:force_lock_stitches="True"
            inkscape:label="path2268 1" />
         <path
            id="path2266-1-1"
@@ -39121,6 +38705,11 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          style="display:inline"
          id="g166-1-1-1-1-1-1-1">
         <path
+           style="display:inline;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
+           d="M 5.4375,48.3125 C 7.4897651,49.338633 12.215874,51.019014 16.511617,50.743875 18.649837,54.546877 22.379932,61.347391 11.6875,60.4375"
+           id="path179-1-1-1"
+           sodipodi:nodetypes="ccc" />
+        <path
            d="M 10.6988,61.3849 C 12.788662,61.835986 15.021539,62.061046 17.118926,61.53413 18.55843,61.242495 19.849388,60.209417 20.2708,58.777077 20.935432,56.540513 19.772986,54.245037 18.3227,52.5895 M 10.7432,58.2337 C 11.887703,58.655909 13.127912,58.793699 14.340466,58.686368 15.44568,58.680902 16.72167,58.08548 16.892774,56.881032 17.144735,55.273584 16.0221,53.951778 15.2477,52.6683 M 16,57.1875 20.5,59.75"
            style="fill:none;stroke:#000000;stroke-width:1"
            inkstitch:satin_column="True"
@@ -39160,11 +38749,6 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            inkstitch:contour_underlay_inset_percent="0"
            inkstitch:zigzag_underlay="False" />
       </g>
-      <path
-         style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-         d="M 5.4375,48.3125 C 7.4897651,49.338633 12.215874,51.019014 16.511617,50.743875 18.649837,54.546877 22.379932,61.347391 11.6875,60.4375"
-         id="path179-1-1-1"
-         sodipodi:nodetypes="ccc" />
       <path
          d="M 3.99982,50.305752 C 7.4661066,51.768673 11.204763,52.642403 14.979493,52.583481 18.344525,52.552124 21.953162,51.934524 24.575493,49.665914 26.753966,47.769781 27.762949,44.838497 27.7881,42.004547 27.902204,39.19069 27.236529,36.162629 25.182711,34.115156 22.933081,31.812963 19.7531,30.808963 16.680046,30.170269 14.33227,29.612682 11.798291,29.246725 9.8967632,27.638619 8.4903823,26.426088 8.2061946,24.405949 8.501519,22.66284 8.7682996,20.64363 10.259217,18.931002 12.145789,18.225602 15.206202,17.090608 18.658902,17.411523 21.674063,18.535759 23.057522,19.055115 24.38085,19.728709 25.6188,20.5354 M 3.99977,44.8631 C 7.3778982,47.051017 11.320747,48.633775 15.407088,48.41738 17.778088,48.322019 20.363729,47.611254 21.823152,45.60218 23.006277,43.901874 23.123217,41.653874 22.667745,39.68777 22.184059,37.739397 20.41109,36.425611 18.571066,35.857694 15.399202,34.820735 11.998992,34.52974 8.9565948,33.088056 6.6501002,32.062734 4.627244,30.157471 3.9422994,27.672191 3.2522125,25.176741 3.3913682,22.437516 4.3502937,20.031216 5.511163,17.117424 8.1405185,14.96121 11.107789,14.061009 15.88815,12.606487 21.055537,13.625473 25.618765,15.345839 M 24.5625,13.875 C 24.5625,16.25 24.5625,18.625 24.5625,21 M 2.625,24.25 C 4.8333333,24.25 7.0416667,24.25 9.25,24.25 M 21.8125,41.75 C 24.145833,41.75 26.479167,41.75 28.8125,41.75 M 5.125,44.5625 C 5.125,46.9375 5.125,49.3125 5.125,51.6875 M 14.0625,35.5625 C 15.104167,33.479167 16.145833,31.395833 17.1875,29.3125 M 10.1875,13.0625 C 10.9375,15.104167 11.6875,17.145833 12.4375,19.1875 M 17.0625,47.4375 C 17.666667,49.333333 18.270833,51.229167 18.875,53.125"
          id="path1149-1-1-1-1"
@@ -40506,9 +40090,9 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          transform="translate(-12,1.5)">
         <path
            style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
-           d="M 30.40625,58.718751 C 30.029901,58.851636 20.643725,60.540825 26.625,51.156251 26.25,50.875001 21.125,47.125 21.125,47.125"
+           d="M 21.125,47.125 C 21.125,47.125 26.25,50.875001 26.625,51.156251 20.643725,60.540825 30.029901,58.851636 30.40625,58.718751"
            id="path246-1-1-1-1"
-           sodipodi:nodetypes="cc" />
+           sodipodi:nodetypes="ccc" />
         <path
            d="M 31.4153,60.1342 C 29.395229,60.646929 27.183676,60.610679 25.244545,59.807323 24.096178,59.299998 23.242862,58.19968 23.103447,56.942969 22.723222,54.662151 23.995793,52.579309 25.4104,50.9157 M 31.3097,56.9227 C 30.17557,57.405728 28.803288,57.512414 27.660754,57.000143 26.627908,56.530594 26.38607,55.241108 26.684023,54.244623 26.975112,53.038149 27.811345,52.076099 28.4245,51.0245 M 22.6562,58.5625 C 24.447867,57.5 26.239533,56.4375 28.0312,55.375"
            style="fill:none;stroke:#000000;stroke-width:1"
@@ -40612,7 +40196,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
     <g
        inkscape:groupmode="layer"
        inkscape:label="GlyphLayer-Ů"
-       style="display:inline"
+       style="display:none"
        id="g1167">
       <path
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
@@ -40624,10 +40208,10 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          style="display:inline"
          id="g257-1-1">
         <path
-           d="M 15.372739,17.557636 C 14.099392,17.51893 12.862086,17.075355 11.7715,16.4343 9.3573438,15.08357 8.2641278,12.053602 8.7662215,9.4059581 9.1946663,6.9108294 11.086002,4.7273521 13.529397,4.0225008 16.380705,3.1314226 19.770179,4.2464324 21.39893,6.783986 23.147202,9.382787 22.934193,13.193662 20.70117,15.446392 19.305474,16.817553 17.327276,17.590008 15.372739,17.557636 M 15.594,14.5104 C 14.832783,14.523099 14.070317,14.293278 13.441137,13.865041 11.965243,12.91512 11.396304,10.908593 12.007007,9.2898874 12.559354,7.6743201 14.309506,6.6438785 15.992253,6.8575057 17.951326,6.9860443 19.546528,8.83751 19.449376,10.784697 19.464095,12.801771 17.606008,14.591859 15.594,14.5104 M 7.6562501,10.1875 12.625,10.53125 M 15.59375,7.5625001 V 2.78125 M 18.53125,11.09375 23.59375,10.96875"
+           d="M 9.2805227,13.651159 C 8.6840057,12.335372 8.4987454,10.816415 8.7662215,9.4059581 9.1946663,6.9108294 11.086002,4.7273521 13.529397,4.0225008 16.380705,3.1314226 19.770179,4.2464324 21.39893,6.783986 23.147202,9.382787 22.934193,13.193662 20.70117,15.446392 19.305474,16.817553 17.327276,17.590008 15.713334,17.554469 14.099392,17.51893 12.862086,17.075355 11.7715,16.4343 10.643417,15.803133 9.8037596,14.805305 9.2805227,13.651159 M 12.183926,12.439275 C 11.705119,11.474833 11.623666,10.305957 12.007007,9.2898874 12.559354,7.6743201 14.309506,6.6438785 15.992253,6.8575057 17.951326,6.9860443 19.546528,8.83751 19.449376,10.784697 19.464095,12.801771 17.606008,14.591859 16.219395,14.557479 14.832783,14.523099 14.070317,14.293278 13.441137,13.865041 12.891669,13.51139 12.467908,13.01129 12.183926,12.439275 M 7.6562501,10.1875 12.625,10.53125 M 15.59375,7.5625001 V 2.78125 M 18.53125,11.09375 23.59375,10.96875"
            id="path1076-1-1-1"
            style="fill:none;stroke:#000000"
-           sodipodi:nodetypes="ccccccccccccccccccc"
+           sodipodi:nodetypes="ccccccccccccccccccccc"
            inkstitch:satin_column="True"
            inkstitch:satin_method="satin_column"
            inkstitch:short_stitch_inset="30"
@@ -40720,7 +40304,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
            x="8.8630695"
            y="41.863815"
            inkscape:label="command marker"
-           transform="translate(16.125, 6.9375)" />
+           transform="translate(16.125,6.9375)" />
       </g>
     </g>
     <g
@@ -40891,9 +40475,9 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2194-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846"
+         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 7.12379,25.1341 M 2.9513,39.969 8.51659,39.8846 M 1.875,34.0625 H 8.3750001"
          inkstitch:satin_column="True"
-         sodipodi:nodetypes="cccccccccccc"
+         sodipodi:nodetypes="cccccccccccccc"
          inkstitch:satin_method="satin_column"
          inkstitch:short_stitch_inset="30"
          inkstitch:short_stitch_distance_mm="0.1"
@@ -40929,7 +40513,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2195-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916"
+         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916 M 9.3750001,37 14.875,36.875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -40967,7 +40551,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2196-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218"
+         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218 M 16.4375,38.0625 H 21.875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41005,7 +40589,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2197-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968"
+         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968 M 23,31.25 H 30.0625"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41099,9 +40683,9 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2194-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846"
+         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 7.31129,25.1341 M 2.9513,39.969 8.51659,39.8846 M 1.4375,32.5 H 8.0000001"
          inkstitch:satin_column="True"
-         sodipodi:nodetypes="cccccccccccc"
+         sodipodi:nodetypes="cccccccccccccc"
          inkstitch:satin_method="satin_column"
          inkstitch:short_stitch_inset="30"
          inkstitch:short_stitch_distance_mm="0.1"
@@ -41137,7 +40721,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2195-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916"
+         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916 M 8.6875001,37.375 H 14.9375"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41175,7 +40759,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2196-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218"
+         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218 M 16.5,37.5625 21.9375,37.375"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41213,7 +40797,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2197-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968"
+         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968 M 22.875,31.3125 H 30.0625"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41350,7 +40934,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2194-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846"
+         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846 M 2.25,33.9375 H 8.3125001"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41388,7 +40972,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2195-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916"
+         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916 M 9.4375001,37.4375 14.8125,37.5625"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41426,7 +41010,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2196-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218"
+         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218 M 16.125,37.625 22.0625,37.4375"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41464,7 +41048,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2197-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968"
+         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968 M 23.5625,29.8125 29.9375,29.75"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41557,7 +41141,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2194-1-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846"
+         d="M 0.103637,14.7486 1.67189,25.2481 3.86857,39.9551 5.52056,51.0152 M 5.06132,14.6842 6.3477,25.5869 8.0355,39.8919 9.2955,51.17145 M 1.18052,25.2125 6.99879,25.6341 M 2.9513,39.969 8.51659,39.8846 M 2.125,33.625 H 8.2500001"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41595,7 +41179,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2195-1-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916"
+         d="M 7.11431,51.17145 9.02783,42.7516 11.3693,31.7053 12.7456,25.2125 M 10.6705,51.0152 12.5524,42.7516 15.0681,31.7053 16.3562,25.30625 M 10.7933,31.7053 H 15.684 M 8.60092,42.7516 H 13.4916 M 9.2500001,37.125 H 14.875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41633,7 +41217,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2196-1-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218"
+         d="M 14.6831,25.24375 15.9297,30.8621 18.8244,43.5105 20.5592,51.0904 M 18.4187,25.2125 19.6273,30.8621 22.3332,43.5105 23.78485,51.0895 M 18.551,43.5105 H 22.5142 M 15.4311,30.8621 H 20.3218 M 16.4375,37.9375 H 22.125"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -41671,7 +41255,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path2197-1-1-1-1"
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel"
-         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968"
+         d="M 26.1437,14.7565 25.7563,18.0451 22.8262,42.9203 21.71545,51.12165 M 31.1086,14.7565 30.6174,18.0451 26.9019,42.9203 25.6911,51.027 M 28.0795,42.9203 H 22.3455 M 31.621,18.0451 H 25.2968 M 23,31.5625 29.6875,31.6875"
          inkstitch:satin_column="True"
          sodipodi:nodetypes="cccccccccccc"
          inkstitch:satin_method="satin_column"
@@ -42775,7 +42359,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
        style="display:none"
        id="g1184">
       <path
-         style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
+         style="display:inline;fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:fill markers stroke"
          d="M 3.4572315,50.172018 24.453589,17.707771 15.25,14"
          id="path2165-1-1-1" />
       <g
@@ -42946,7 +42530,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
          d="M 2.2767134,48.907178 8.432272,39.968969"
          id="path2154-1-1-1-1-1-1-1-1-1" />
       <path
-         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668"
+         d="M 23.080036,41.92463 15.4671,42.0025 H 10.5385 L 8.0642873,41.924791 M 22.580661,37.907925 15.3722,37.9014 H 10.5203 L 8.5262082,37.907686 M 10.5193,37.6712 10.5403,42.4143 M 15.3678,37.7133 15.4732,42.2668 M 21,42.6875 20.75,36.75"
          style="fill:none;stroke:#000000;stroke-width:1"
          inkstitch:satin_column="True"
          inkstitch:pull_compensation_mm="0.2"
