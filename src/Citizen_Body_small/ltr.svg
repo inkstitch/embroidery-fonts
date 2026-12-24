@@ -23,14 +23,14 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="16"
-     inkscape:cx="28"
-     inkscape:cy="25.125"
+     inkscape:cx="15.9375"
+     inkscape:cy="32.9375"
      inkscape:window-width="1920"
      inkscape:window-height="1131"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g1182"
+     inkscape:current-layer="g1085"
      showguides="true"
      inkscape:lockguides="true"
      showgrid="false"
@@ -26932,7 +26932,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
     <g
        inkscape:groupmode="layer"
        inkscape:label="GlyphLayer-D"
-       style="display:none"
+       style="display:inline"
        id="g1085">
       <path
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
@@ -26942,7 +26942,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
       <path
          id="path1088-5"
          style="display:inline;fill:none;stroke:#000000"
-         d="M 3.36689,51.988792 V 14.562586 M 8.6071,51.973992 V 14.702386 M 2.5,17.070386 H 9.9375 M 2.1875,30.695386 H 9.5000001 M 2.5625,45.945386 H 9.6875001"
+         d="M 3.36689,51.232886 V 14.562586 M 8.6071,51.218086 V 14.702386 M 2.5,17.070386 H 9.9375 M 2.1875,30.695386 H 9.5000001 M 2.5625,45.945386 H 9.6875001"
          sodipodi:nodetypes="cccccccccc"
          inkstitch:satin_column="True"
          inkstitch:satin_method="satin_column"
@@ -31531,7 +31531,7 @@ Copyright (c) 2015 Christopher Simpkins / Copyright (c) 2003 by Bitstream, Inc. 
     <g
        inkscape:groupmode="layer"
        inkscape:label="GlyphLayer-Č"
-       style="display:inline"
+       style="display:none"
        id="g1082">
       <path
          style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:bevel;paint-order:fill markers stroke"
